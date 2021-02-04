@@ -4,6 +4,7 @@
 
 The PlugIn has 3 major components: 
 
+https://github.com/RhinoxHide/VirtualSetWindow/blob/main/Screenshots_Full_HD/White_Box_ABC.png
 
 **A: The Tracker:**
 The tracker is linked to the tracking device in the real world. This could be anything from a phone to a vive tracker for example. In Unreal it is represented by the little smartphone model. 
