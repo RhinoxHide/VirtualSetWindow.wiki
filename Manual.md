@@ -21,4 +21,4 @@ Give VSW_Tracker the coordinates 0, 0, 0 and VSW_Image the x coordinate of 700 r
 ![vsw-attach-distance](https://github.com/RhinoxHide/VirtualSetWindow/blob/main/Screenshots_Manual/vsw-attach-distance.jpg)
 
 6. To change the aspect ratio or field of view open VSW_Settings. 
-![vsw-settings](https://github.com/RhinoxHide/VirtualSetWindow/blob/main/Screenshots_Manual/vsw-settings.PNG)
+![vsw-settings](https://github.com/RhinoxHide/VirtualSetWindow/blob/main/Screenshots_Manual/vsw-settings.png)
