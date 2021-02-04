@@ -8,6 +8,8 @@
 
 3. Go to Edit -> Plugins, activate Virtual Set Window and restart unreal engine.
 
+![vsw-install_plugins](https://github.com/RhinoxHide/VirtualSetWindow/blob/main/Screenshots_Manual/vsw-install_plugins.png)
+
 4. Open "virtualsetwindow Content" in the content browser of your project.
 Move VSW_Image, VSW_Screen and VSW_Tracker into your scene.
 Attach VSW_Image and VSW_Tracker to your tracker object.
