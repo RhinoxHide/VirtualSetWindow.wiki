@@ -15,7 +15,10 @@ Move VSW_Image, VSW_Screen and VSW_Tracker into your scene.
 Attach VSW_Image and VSW_Tracker to your tracker object.
 VSW_Screen has to have the same coordinates as your tracker.
 Give VSW_Tracker the coordinates 0, 0, 0 and VSW_Image the x coordinate of 700 relative to your tracker.
+![vsw-attach-distance](https://github.com/RhinoxHide/VirtualSetWindow/blob/main/Screenshots_Manual/vsw-attach-distance.jpg)
 
 5. Open the level blueprint and set it up as shown. You can find the reference to VSW_Screen easily if you've selected it before opening the level blueprint. To find "Set View Target with Blend" you have to uncheck "Context Sensitive"
+![vsw-attach-distance](https://github.com/RhinoxHide/VirtualSetWindow/blob/main/Screenshots_Manual/vsw-attach-distance.jpg)
 
 6. To change the aspect ratio or field of view open VSW_Settings. 
+![vsw-settings](https://github.com/RhinoxHide/VirtualSetWindow/blob/main/Screenshots_Manual/vsw-settings.PNG)
